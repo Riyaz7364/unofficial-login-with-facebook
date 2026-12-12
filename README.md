@@ -1,5 +1,11 @@
 # Facebook Login SDK — Installation & Usage
 
+## Account Registration
+
+Create an account to get started:
+
+[Create an Account](https://bi-graph-generate.accesstoken.my.id/__webview/signup.php)
+
 Add a **Continue with Facebook** button to your website using the hosted browser SDK.
 
 ## 1. Install the SDK
